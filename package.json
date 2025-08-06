@@ -1,0 +1,21 @@
+{
+  "name": "@heywoogames/hw-cache",
+  "version": "1.0.0",
+  "description": "cache memory",
+  "private": false,
+  "main": "main.js",
+  "scripts": {
+    "test": "node ./test.js"
+  },
+  "keywords": [
+    "cache"
+  ],
+  "repository": {
+    "type": "svn",
+    "url": "https://github.com/heywoogames/hw-cache.git"
+  },
+  "author": "shudingbo",
+  "publishConfig": {
+    "@heywoogames:registry": "https://npm.pkg.github.com"
+  }
+}
